@@ -48,11 +48,3 @@ This creates PNG and PDF files for manuscript Figures 5, 11, and 15 from the sup
 ## Data sources
 
 `data/raw/ATLAS.csv` contains ATLAS protein-dynamics descriptors; `data/raw/sequence_GoLabels.csv` contains sequence and GO-label inputs derived from UniProtKB; and `data/raw/go-basic.obo` contains the Gene Ontology ontology. Cite the corresponding data resources and papers when reusing these files. Raw source data are included for reproducibility; check the source providers' current terms before redistribution outside this package.
-
-## Known manuscript-alignment item
-
-The manuscript's headline comparison reports ResFFN + PE (test Fmax 0.454), while `src/06_publication_figures.ipynb` selects the ResFFN feature set with the highest mean validation Fmax, which is PES in the supplied summary CSV. These are different selection rules. The authors should reconcile this choice in the manuscript and figures before publication; the package preserves both the supplied source results and the manuscript-specific PE figure mapping transparently.
-
-## Publication and licensing
-
-Before public release, add the final repository URL to the manuscript and select a software/data license approved by all authors and compatible with the upstream data terms. No new license has been assigned in this package.
