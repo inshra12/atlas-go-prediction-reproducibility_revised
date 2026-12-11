@@ -1,0 +1,4 @@
+stage,MFO,BPO,CCO,Total
+Propagated training-annotation terms before frequency filter,1513,5514,836,7863
+Terms retained at >= 5 training proteins,344,1350,267,1961
+Ontology roots removed for scoring,343,1349,266,1958

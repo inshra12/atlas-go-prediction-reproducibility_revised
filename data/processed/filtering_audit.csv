@@ -1,0 +1,7 @@
+stage,n_proteins
+ATLAS rows before duplicate removal,1938
+ATLAS rows after duplicate removal,1534
+ATLAS rows after missing static-feature removal,1534
+ATLAS-UniProt GO intersection before split,1504
+After training-derived GO vocabulary applied,1504
+Final proteins after zero-label removal,1356

@@ -1,0 +1,36 @@
+{
+  "n_proteins": 1356,
+  "protbert_model": "Rostlab/prot_bert",
+  "protbert_embedding_dimension": 1024,
+  "protbert_max_residues": 1000,
+  "protbert_pooling": "mean pooling over residue tokens only; CLS, SEP, and padding excluded",
+  "esm2_model": "esm2_t33_650M_UR50D",
+  "esm2_embedding_dimension": 1280,
+  "esm2_max_residues": 1000,
+  "esm2_layer": 33,
+  "esm2_pooling": "mean pooling over residue tokens only; BOS and EOS excluded",
+  "static_features": [
+    "\u03b1%",
+    "\u03b2%",
+    "Coil%",
+    "Len."
+  ],
+  "dynamic_features": [
+    "Avg. RMSF",
+    "Avg. gyr.",
+    "Div. SE",
+    "Div. MM"
+  ],
+  "normalization": "Static and Dynamic ATLAS preprocessing was fitted only on training proteins from the homology-aware split.",
+  "feature_set_dimensions": {
+    "p": 1024,
+    "ps": 1028,
+    "psd": 1032,
+    "e": 1280,
+    "es": 1284,
+    "esd": 1288,
+    "pe": 2304,
+    "pes": 2308,
+    "pesd": 2312
+  }
+}

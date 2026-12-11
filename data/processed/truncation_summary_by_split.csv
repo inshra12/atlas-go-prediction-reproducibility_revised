@@ -1,0 +1,4 @@
+split,n_proteins,protbert_truncated,esm2_truncated,mean_sequence_length,max_sequence_length
+test,132,16,16,503.8181818181818,3097
+train,1091,93,93,517.4720439963336,7096
+validation,133,14,14,555.2932330827068,7176

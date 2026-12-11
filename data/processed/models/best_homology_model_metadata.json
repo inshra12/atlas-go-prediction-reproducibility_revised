@@ -1,0 +1,22 @@
+{
+  "architecture": "MLP",
+  "feature_set": "PES",
+  "seed": 42,
+  "input_dimension": 2308,
+  "num_go_terms": 1961,
+  "metrics": {
+    "Overall_Fmax": 0.4801538741275026,
+    "Overall_best_threshold": 0.45,
+    "Overall_AUPRC": 0.3328823335685753,
+    "MFO_Fmax": 0.4929181794852,
+    "MFO_AUPRC": 0.365617532434548,
+    "BPO_Fmax": 0.3736039729034135,
+    "BPO_AUPRC": 0.297516204079056,
+    "CCO_Fmax": 0.5501577442663579,
+    "CCO_AUPRC": 0.4520589021232876,
+    "Overall_F_at_validation_threshold": 0.47741721109818586,
+    "Validation_best_Fmax": 0.502765108196905,
+    "Validation_selected_threshold": 0.47000000000000003,
+    "epochs_trained": 100
+  }
+}

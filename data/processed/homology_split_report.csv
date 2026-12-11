@@ -1,0 +1,4 @@
+split,n_proteins,n_clusters,percentage
+train,1091,979,80.46
+validation,133,133,9.81
+test,132,132,9.73
